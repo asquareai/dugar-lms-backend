@@ -1,0 +1,16 @@
+com\dugar\dugarlms20\dto\MenuResponseDTO.class
+com\dugar\dugarlms20\config\SecurityConfig.class
+com\dugar\dugarlms20\config\JwtUtils.class
+com\dugar\dugarlms20\dto\MenuResponseDTO$PermissionsDTO.class
+com\dugar\dugarlms20\controller\AuthController.class
+com\dugar\dugarlms20\entity\Role.class
+com\dugar\dugarlms20\config\AuthTokenFilter.class
+com\dugar\dugarlms20\dto\AuthResponse.class
+com\dugar\dugarlms20\dto\LoginRequest.class
+com\dugar\dugarlms20\repository\RolePermissionRepository.class
+com\dugar\dugarlms20\repository\UserRepository.class
+com\dugar\dugarlms20\Dugarlms20Application.class
+com\dugar\dugarlms20\service\AuthService.class
+com\dugar\dugarlms20\entity\RolePermission.class
+com\dugar\dugarlms20\entity\Menu.class
+com\dugar\dugarlms20\entity\User.class
